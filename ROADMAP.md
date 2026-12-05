@@ -33,7 +33,8 @@ w gicie jest tag `vX.Y.Z` (Android Studio: przy pushu zaznacz „Push tags”).
 | SOM 1.3.0 | StickOnMe: tablica wg makiety — górny pasek z Cofnij/Ponów, dolny pasek dodawania z ikonami, pływający pasek opcji warstwy, uchwyty ✕ i obrót/skala jednym palcem, tło i ramka w panelach z ✓/✕ | 1 |
 | SOM 1.4.0 | StickOnMe: tekst na tablicy w stylu Instagrama — pełny ekran z podglądem na żywo, pionowy suwak rozmiaru, „A” (zwykły / tło / obrys), wyrównanie, B / I / U / cień, czcionki i kolory nad klawiaturą | 1 |
 | 1.9.2 | Hotfix: „Włączono …” to informacja (✕ = zamknij, „Wróć do …” = cofnij), szuflada „jedna lista” bez dubli aplikacji z folderów | 1 |
-Razem od V1: 56 paczek. Kolejne duże tematy = 1.7, 1.8…; poprawki do nich = 1.7.1, 1.7.2…
+| POM 1.0.0 | PickOnMe w repo: dawny projekt GaleriaCleaner jako moduł `:pickonme` (osobny APK `pl.rafal.pickonme`, własna numeracja), ikona w stylu rodziny OnMe | 1 |
+Razem od V1: 57 paczek. Kolejne duże tematy = 1.7, 1.8…; poprawki do nich = 1.7.1, 1.7.2…
 
 ## Etap 1 — szybkie poprawki i ikona aplikacji
 - [x] Ikony aplikacji i folderów na karcie wyrównane do tej samej linii (środek komórki).

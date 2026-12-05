@@ -30,3 +30,4 @@ include(":themes") // OnThemes — aplikacja motywów (osobny moduł, w pakiecie
  
  
 include(":onhand") // OnHand — notatki (osobny moduł, w pakiecie z launcherem)
+include(":pickonme") // PickOnMe — sprzątanie galerii (osobna aplikacja, własny APK)

@@ -20,6 +20,7 @@ local.properties
 keystore.properties
 /app/release
 /stickonme/release
+/pickonme/release
 *.apk
 *.aab
 

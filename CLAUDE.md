@@ -5,6 +5,9 @@ Projekt: launcher na Androida z trybami (LaunchOnMe, pakiet `pl.rafal.contextlau
 APK z modułu `:stickonme` (applicationId `pl.rafal.stickonme`, własna numeracja od 1.0.0). Launcher nie zależy od `:studio` —
 woła StickOnMe jawnymi intencjami i wymienia pliki linkami content:// (`data/StickOnMeBridge.kt` ↔ obiekt `StickOnMe`
 w `StickerLibrary.kt`; stałe muszą się zgadzać). OnThemes i OnHand są nadal w APK launchera.
++ **PickOnMe** (sprzątanie galerii gestami kart, dawny projekt GaleriaCleaner): osobna aplikacja w module `:pickonme`
+(pakiet i applicationId `pl.rafal.pickonme`, własna numeracja od 1.0.0, wersję podbijaj w `pickonme/build.gradle.kts`).
+Launcher od niej nie zależy. Teksty są jeszcze wpisane w kod po polsku — przy kolejnych zmianach przenoś je do zasobów.
 Projekt do nauki i portfolio. Plan prac i historia: `ROADMAP.md`.
 
 ## Jak pracujemy
